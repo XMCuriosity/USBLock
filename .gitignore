@@ -20,6 +20,7 @@ build/
 Thumbs.db
 desktop.ini
 
-# 开发工具和临时文件（不纳入版本控制）
-tools/
-Handle.zip
+# AI 助手配置
+.qwen/
+
+# 开发工具和临时文件（不纳入版本�
