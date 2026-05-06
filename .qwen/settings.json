@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(wmic *)",
+      "Bash(powershell *)",
+      "Bash(explorer *)",
+      "Bash(dir *)",
+      "Bash(tasklist)",
+      "Bash(findstr *)",
+      "Bash(taskkill *)",
+      "Bash(del *)",
+      "Bash(copy *)",
+      "Bash(handle.exe *)",
+      "Bash(os.system *)",
+      "Bash(cmd *)",
+      "Bash(\"dist\\usb 设备检测.exe\")"
+    ]
+  },
+  "$version": 3
+}
